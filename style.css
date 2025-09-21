@@ -1,4 +1,16 @@
-/* Card Scrollbar*/
+.btn-outline-primary {
+  background-color: #42a5f5;   /* Lighter blue */
+  color: #0d47a1;              /* Dark blue text */
+  border-color: #42a5f5;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: #1976d2;   /* Slightly darker blue on hover */
+  color: #fff;
+  border-color: #1976d2;
+}
+
 .cards-row::-webkit-scrollbar {
   height: 10px;
   background: #e0e7ef;
@@ -21,11 +33,15 @@
   flex-direction: row;
   gap: 20px;
   overflow-x: auto;
-  width: 1100px;
-  max-width: 100%;
+  max-width: 1300px;
+  width: 100%;
   margin: 0 auto;
   padding: 0;
   background: rgb(243, 240, 240);
+}
+
+html {
+  direction: ltr;
 }
 
 body {
@@ -84,6 +100,10 @@ body {
 }
 
 /* Card Section */
+.timeline {
+  background-color: rgb(243, 240, 240);
+}
+
 .card-container {
   position: relative;
   background: rgb(255, 255, 255);
@@ -91,7 +111,7 @@ body {
   padding: 20px;
   width: 180px;
   min-height: auto;
-  text-align: left;
+  text-align: start;
   margin: 20px;
   display: flex;
   flex-direction: column;
@@ -111,6 +131,7 @@ body {
 .card-container>h3 {
   margin-top: 10px;
   margin-bottom: 0px;
+  font-size: 20px;
 }
 
 .card-container>.card-desc {
@@ -138,7 +159,7 @@ body {
 
 .card-container:hover>.card-desc {
   display: block;
-  font-size: 1rem;
+  font-size: 12px;
 }
 
 .card-container>img {
@@ -148,6 +169,23 @@ body {
   border-radius: 4px;
   margin-top: 12px;
 }
+
+.threeColumn.container {
+  background-color: rgb(243, 240, 240);
+  padding: 32px 0;
+  padding: 24px 16px;
+  text-align: right;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  max-width: 100%;
+  margin: 0;
+}
+
+.threeColumn .col-md-4 {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 
 .footer-msg {
   height: auto;
@@ -173,21 +211,12 @@ body {
     max-width: 80px;
   }
 
-  .cards-row {
-    padding-top: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    overflow-x: visible;
-    max-width: 100%;
-    width: 100%;
-    gap: 20px;
-  }
 
   .card-container {
     width: 90vw;
     min-width: 200px;
     margin: 0 auto;
+    text-align: start;
     transition: background-color 0.5s, box-shadow 0.5s;
   }
 

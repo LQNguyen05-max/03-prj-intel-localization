@@ -1,11 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- Set language to Arabic and enable RTL text direction for localization -->
+<html lang="en" dir="rtl">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Bootstrap RTL CSS for right-to-left layout -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" rel="stylesheet"
+    integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous">
 </head>
 
 <body>
@@ -33,7 +38,7 @@
   </header>
 
   <!-- Timeline Cards Section -->
-  <section>
+  <section class="timeline">
     <!-- Card 1: 1968 -->
     <div class="cards-row">
       <div class="card-container">
@@ -145,7 +150,56 @@
       </div>
     </div>
   </section>
-  <p class="footer-msg">Scroll to view timeline | Hover over cards to learn more!</p>
+
+  <section class="threeColumn pt-5 container">
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <h4>Renewable Energy</h4>
+        <p>Renewable Energy is Intel's commitment to using clean power sources in its operations, helping reduce carbon
+          emissions and support a sustainable future for technology and the planet.</p>
+        <a href="https://www.intel.com/content/www/us/en/energy/energy-overview.html"
+          class="btn btn-outline-primary">See More</a>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h4>Semiconductor</h4>
+        <p>Semiconductor innovation drives Intel's advancements in computing, enabling faster, more efficient devices
+          and powering progress in industries worldwide.</p>
+        <a href="https://www.intel.com/content/www/us/en/foundry/overview.html" class="btn btn-outline-primary">See
+          More</a>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h4>RISE</h4>
+        <p>RISE is Intel's strategy for Responsible, Inclusive, Sustainable, and Enabling practices, guiding the company
+          toward positive impact in society and the environment.</p>
+        <a href="https://www.intel.com/content/www/us/en/corporate/artificial-intelligence/digital-readiness-home.html"
+          class="btn btn-outline-primary">See More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscription Form -->
+  <section class="subscription-section py-4" style="background: white">
+    <div class="container">
+      <form class="row justify-content-center align-items-center g-2 p-4 rounded">
+        <div class="col-12 mb-2 text-center">
+          <label for="subscribeEmail" class="form-label w-100 mb-3"
+            style="font-weight: bold; font-size: 2rem; font-family: Helvetica, sans-serif">Subscribe to our
+            Newsletter</label>
+          <input type="email" class="form-control mx-auto" style="max-width: 350px;" id="subscribeEmail"
+            placeholder="Johndoe123@gmail.com" required>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-primary px-5">Confirm</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <p class="footer-msg">© Intel Corporation. All rights reserved. Failure to comply with the privacy agreement and security agreement results in copyright strike
+
+  </p>
+  <!-- Bootstrap JS Bundle for interactive components (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>
